@@ -2,7 +2,7 @@ name: GitHub Pages (Editor's Copy)
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "master", "main" ]
   workflow_dispatch:
 
 permissions:
