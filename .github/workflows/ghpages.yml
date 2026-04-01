@@ -34,7 +34,7 @@ jobs:
           python -m pip install --upgrade xml2rfc
 
       - name: Build Editor's Copy
-        run: make html txt
+        run: make all
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
